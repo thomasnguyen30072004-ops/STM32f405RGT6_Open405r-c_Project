@@ -1,0 +1,12 @@
+../Core/Src/stm32f4xx_it.c:72:6:NMI_Handler	1
+../Core/Src/stm32f4xx_it.c:87:6:HardFault_Handler	1
+../Core/Src/stm32f4xx_it.c:102:6:MemManage_Handler	1
+../Core/Src/stm32f4xx_it.c:117:6:BusFault_Handler	1
+../Core/Src/stm32f4xx_it.c:132:6:UsageFault_Handler	1
+../Core/Src/stm32f4xx_it.c:147:6:DebugMon_Handler	1
+../Core/Src/stm32f4xx_it.c:167:6:TIM7_IRQHandler	1
+../Core/Src/stm32f4xx_it.c:181:6:DMA2_Stream3_IRQHandler	1
+../Core/Src/stm32f4xx_it.c:195:6:CAN2_TX_IRQHandler	1
+../Core/Src/stm32f4xx_it.c:209:6:CAN2_RX0_IRQHandler	1
+../Core/Src/stm32f4xx_it.c:223:6:CAN2_RX1_IRQHandler	1
+../Core/Src/stm32f4xx_it.c:237:6:CAN2_SCE_IRQHandler	1
